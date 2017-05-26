@@ -1,13 +1,20 @@
-Welcome to the Mzinga wiki!
+Mzinga is an AI program to play the board-game Hive.
 
-## Bugs ##
-### Base Pieces ###
-* [Queen Bee](QueenBee)
-* [Beetle](Beetle)
-* [Grasshopper](Grasshopper)
-* [Spider](Spider)
-* [Soldier Ant](SoldierAnt)
-### Expansion Pieces ###
-* [Mosquito](Mosquito)
-* [Ladybug](Ladybug)
-* [Pillbug](Pillbug)
+## Getting Started ##
+[Hive](Hive)
+
+[Mzinga](Mzinga)
+
+## Mzinga Projects ##
+[Mzinga.Core](Mzinga.Core)
+
+[Mzinga.Engine](Mzinga.Engine)
+
+[Mzinga.Trainer](Mzinga.Trainer)
+
+[Mzinga.Viewer](Mzinga.Viewer)
+
+## Resources ##
+[BoardGameGeek Forums](https://boardgamegeek.com/forums/thing/2655/hive)
+
+[Chess Programming Wiki](https://chessprogramming.wikispaces.com/)

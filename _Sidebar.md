@@ -4,7 +4,7 @@
 
 [Mzinga](Mzinga)
 
-** Projects **
+**Projects**
 
 [Mzinga.Core](Mzinga.Core)
 
@@ -14,7 +14,7 @@
 
 [Mzinga.Viewer](Mzinga.Viewer)
 
-** Other **
+**Other**
 
 [External Resources](Resources)
 

@@ -14,7 +14,8 @@ Mzinga is an AI program to play the board-game Hive.
 
 [Mzinga.Viewer](Mzinga.Viewer)
 
-## Resources ##
-[BoardGameGeek Forums](https://boardgamegeek.com/forums/thing/2655/hive)
+## Other ##
 
-[Chess Programming Wiki](https://chessprogramming.wikispaces.com/)
+[External Resources](Resources)
+
+[Universal Hive Interface](UniversalHiveInterface)

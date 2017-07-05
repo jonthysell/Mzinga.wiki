@@ -28,20 +28,20 @@ Mzinga follows these rules when generating moves:
 ### Initial Position (no expansions) ###
 
 | Depth | Nodes | Confirmed* | Speed (KN/s)** |
-|------:|------:|:-----------|---------------:|
+|------:|------:|:----------:|---------------:|
 |0|1|Yes|0.1|
-|1|4|Yes|0.3|
-|2|96|Yes|7.0|
-|3|1,440|Yes|75.0|
-|4|21,600|No|81.1|
-|5|516,240|No|155.3|
-|6|12,219,480|No|161.6|
-|7|181,641,900|No|98.5|
-|8|2,657,293,800|No|94.1|
+|1|4|Yes|0.4|
+|2|96|Yes|20.2|
+|3|1,440|Yes|1403.1|
+|4|21,600|No|2021.4|
+|5|516,240|No|1944.5|
+|6|12,219,480|No|2876.1|
+|7|181,641,900|No|1579.3|
+|8|2,657,293,800|No|-|
 
 *: Confirmed means the number of nodes have been independently calculated without Mzinga.
 
-**: Calculated on an Intel Xenon E5-1650 v3 (6 cores @ 3.50GHz) with 32GB RAM
+**: Calculated using [perft.cmd](../../blob/master/scripts/perft.cmd) on an Intel Xenon E5-1650 v3 (6 cores @ 3.50GHz) with 32GB RAM
 
 ### External References: ###
 

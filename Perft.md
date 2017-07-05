@@ -27,17 +27,17 @@ Mzinga follows these rules when generating moves:
 
 ### Initial Position (no expansions) ###
 
-| Depth | Nodes | Confirmed* | Speed (KN/s)** |
-|------:|------:|:----------:|---------------:|
-|0|1|Yes|0.1|
-|1|4|Yes|0.4|
-|2|96|Yes|20.2|
-|3|1,440|Yes|1403.1|
-|4|21,600|No|2021.4|
-|5|516,240|No|1944.5|
-|6|12,219,480|No|2876.1|
-|7|181,641,900|No|1579.3|
-|8|2,657,293,800|No|-|
+| Depth |         Nodes | Confirmed* | Time (ms)** | Speed (KN/s)** |
+|------:|--------------:|:----------:|------------:|---------------:|
+|     0 |             1 |    Yes     |          10 |            0.1 |
+|     1 |             4 |    Yes     |          10 |            0.4 |
+|     2 |            96 |    Yes     |           5 |           20.2 |
+|     3 |         1,440 |    Yes     |           1 |        1,403.1 |
+|     4 |        21,600 |     No     |          11 |        2,021.4 |
+|     5 |       516,240 |     No     |         265 |        1,944.5 |
+|     6 |    12,219,480 |     No     |       4,249 |        2,876.1 |
+|     7 |   181,641,900 |     No     |     115,012 |        1,579.3 |
+|     8 | 2,657,293,800 |     No     |   1,836,961 |        1,446.6 |
 
 *: Confirmed means the number of nodes have been independently calculated without Mzinga.
 

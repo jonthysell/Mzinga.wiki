@@ -29,20 +29,20 @@ Mzinga follows these rules when generating moves:
 
 | Depth |          Nodes | Confirmed* |    Time** | Speed (KN/s)** |
 |------:|---------------:|:----------:|----------:|---------------:|
-|     0 |              1 |    Yes     |       6ms |           0.16 |
-|     1 |              4 |    Yes     |       9ms |           0.44 |
-|     2 |             96 |    Yes     |       5ms |          19.25 |
-|     3 |          1,440 |    Yes     |       1ms |       1,610.56 |
-|     4 |         21,600 |     No     |       8ms |       2,671.78 |
-|     5 |        516,240 |     No     |     222ms |       2,322.70 |
-|     6 |     12,219,480 |     No     |   4,025ms |       3,035.65 |
-|     7 |    181,464,200 |     No     |     1m47s |       1,694.63 |
-|     8 |  2,651,558,410 |     No     |    28m53s |       1,529.92 |
-|     9 | 98,813,813,835 |     No     |    14h29m |       1,896.13 |
+|     0 |              1 |    Yes     |       0ms |        &infin; |
+|     1 |              4 |    Yes     |       5ms |            0.8 |
+|     2 |             96 |    Yes     |       2ms |           48.0 |
+|     3 |          1,440 |    Yes     |       1ms |        1,440.0 |
+|     4 |         21,600 |     No     |      10ms |        2,160.0 |
+|     5 |        516,240 |     No     |     189ms |        2,731.4 |
+|     6 |     12,219,480 |     No     |   4,247ms |        2,877.2 |
+|     7 |    181,464,200 |     No     |     1m57s |        1,552.8 |
+|     8 |  2,651,558,410 |     No     |    31m31s |        1,402.1 |
+|     9 | 98,813,813,835 |     No     |    15h36m |        1,759.5 |
 
 *: Confirmed means the number of nodes have been independently calculated without Mzinga.
 
-**: Calculated using [perft.cmd](../../blob/master/scripts/perft.cmd) on an Intel Xenon E5-1650 v3 (6 cores @ 3.50GHz) with 32GB RAM
+**: Calculated with Mzinga 0.9.18025.1923 on an Intel Xenon E5-1650 v3 (6 cores @ 3.50GHz) with 32GB RAM
 
 ### External References: ###
 

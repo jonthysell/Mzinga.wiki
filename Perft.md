@@ -31,18 +31,18 @@ Mzinga follows these rules when generating moves:
 |------:|---------------:|:----------:|----------:|---------------:|
 |     0 |              1 |    Yes     |       0ms |        &infin; |
 |     1 |              4 |    Yes     |       5ms |            0.8 |
-|     2 |             96 |    Yes     |       2ms |           48.0 |
-|     3 |          1,440 |    Yes     |       1ms |        1,440.0 |
-|     4 |         21,600 |     No     |      10ms |        2,160.0 |
-|     5 |        516,240 |     No     |     189ms |        2,731.4 |
-|     6 |     12,219,480 |     No     |   4,247ms |        2,877.2 |
-|     7 |    181,464,200 |     No     |     1m57s |        1,552.8 |
-|     8 |  2,651,558,410 |     No     |    31m31s |        1,402.1 |
-|     9 | 98,813,813,835 |     No     |    15h36m |        1,759.5 |
+|     2 |             96 |    Yes     |      12ms |            8.0 |
+|     3 |          1,440 |    Yes     |       4ms |          360.0 |
+|     4 |         21,600 |     No     |      11ms |        1,963.6 |
+|     5 |        516,240 |     No     |      70ms |        7,374.9 |
+|     6 |     12,219,480 |     No     |   1,388ms |        8,803.7 |
+|     7 |    181,464,200 |     No     |       36s |        5,070.0 |
+|     8 |  2,651,558,410 |     No     |     9m40s |        4,573.7 |
+|     9 | 98,813,813,835 |     No     |     4h59m |        5,514.0 |
 
 *: Confirmed means the number of nodes have been independently calculated without Mzinga.
 
-**: Calculated with Mzinga 0.9.18025.1923 on an Intel Xenon E5-1650 v3 (6 cores @ 3.50GHz) with 32GB RAM
+**: Calculated with Mzinga 0.9.18030.1801 on an Intel Xenon E5-1650 v3 (6 cores @ 3.50GHz) with 32GB RAM
 
 ### External References: ###
 

@@ -27,18 +27,19 @@ Mzinga follows these rules when generating moves:
 
 ### Initial Position (no expansions) ###
 
-| Depth |          Nodes | Confirmed* |    Time** | Speed (KN/s)** |
-|------:|---------------:|:----------:|----------:|---------------:|
-|     0 |              1 |    Yes     |       0ms |        &infin; |
-|     1 |              4 |    Yes     |       5ms |            0.8 |
-|     2 |             96 |    Yes     |      12ms |            8.0 |
-|     3 |          1,440 |    Yes     |       4ms |          360.0 |
-|     4 |         21,600 |     No     |      11ms |        1,963.6 |
-|     5 |        516,240 |     No     |      70ms |        7,374.9 |
-|     6 |     12,219,480 |     No     |   1,388ms |        8,803.7 |
-|     7 |    181,464,200 |     No     |       36s |        5,070.0 |
-|     8 |  2,651,558,410 |     No     |     9m40s |        4,573.7 |
-|     9 | 98,813,813,835 |     No     |     4h59m |        5,514.0 |
+| Depth |             Nodes | Confirmed* |    Time** | Speed (KN/s)** |
+|------:|------------------:|:----------:|----------:|---------------:|
+|     0 |                 1 |    Yes     |       0ms |        &infin; |
+|     1 |                 4 |    Yes     |       5ms |            0.8 |
+|     2 |                96 |    Yes     |      12ms |            8.0 |
+|     3 |             1,440 |    Yes     |       4ms |          360.0 |
+|     4 |            21,600 |     No     |       9ms |        2,400.0 |
+|     5 |           516,240 |     No     |      77ms |        6,704.4 |
+|     6 |        12,219,480 |     No     |   1,409ms |        8,672.4 |
+|     7 |       181,464,200 |     No     |       36s |        5,047.3 |
+|     8 |     2,651,558,410 |     No     |     9m57s |        4,442.5 |
+|     9 |    98,813,813,835 |     No     |     4h53m |        5,617.9 |
+|    10 | 3,631,333,115,387 |     No     |  7d19h57m |        5,366.8 |
 
 *: Confirmed means the number of nodes have been independently calculated without Mzinga.
 

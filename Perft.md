@@ -30,20 +30,19 @@ Mzinga follows these rules when generating moves:
 | Depth |             Nodes | Confirmed* |    Time** | Speed (KN/s)** |
 |------:|------------------:|:----------:|----------:|---------------:|
 |     0 |                 1 |    Yes     |       0ms |        &infin; |
-|     1 |                 4 |    Yes     |       5ms |            0.8 |
-|     2 |                96 |    Yes     |      12ms |            8.0 |
-|     3 |             1,440 |    Yes     |       4ms |          360.0 |
-|     4 |            21,600 |     No     |       9ms |        2,400.0 |
-|     5 |           516,240 |     No     |      77ms |        6,704.4 |
-|     6 |        12,219,480 |     No     |   1,409ms |        8,672.4 |
-|     7 |       181,464,200 |     No     |       36s |        5,047.3 |
-|     8 |     2,651,558,410 |     No     |     9m57s |        4,442.5 |
-|     9 |    98,813,813,835 |     No     |     4h53m |        5,617.9 |
-|    10 | 3,631,333,115,387 |     No     |  7d19h57m |        5,366.8 |
+|     1 |                 4 |    Yes     |       4ms |            1.0 |
+|     2 |                96 |    Yes     |      14ms |            6.9 |
+|     3 |             1,440 |    Yes     |       1ms |        1,440.0 |
+|     4 |            21,600 |     No     |       5ms |        4,320.0 |
+|     5 |           516,240 |     No     |     114ms |        4,528.4 |
+|     6 |        12,219,480 |     No     |   2,310ms |        5,289.8 |
+|     7 |       181,641,900 |     No     |       55s |        3,316.1 |
+|     8 |     2,657,392,800 |     No     |    14m23s |        3,078.7 |
+|     9 |    99,375,893,436 |     No     |     7h22m |        3,743.6 |
 
 *: Confirmed means the number of nodes have been independently calculated without Mzinga.
 
-**: Calculated with Mzinga 0.9.18030.1801 on an Intel Xenon E5-1650 v3 (6 cores @ 3.50GHz) with 32GB RAM
+**: Calculated with Mzinga v0.9.18044.0429 on an AMD Ryzen 7 1700X (8 cores @ 3.40GHz) with 32GB RAM.
 
 ### External References: ###
 

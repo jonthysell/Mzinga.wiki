@@ -1,0 +1,1 @@
+The Mzinga.Core library contains all of the logical code necessary to represent and play [Hive](Hive), as well as the all of the code for Mzinga's AI.

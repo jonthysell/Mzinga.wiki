@@ -12,11 +12,11 @@ Assuming you've already validated that moving the Grasshopper does not break the
     startingPosition = starting position of Grasshopper
     
     foreach (Direction direction in Directions)
-        landingPosition = position at direction of startingPosition
+        landingPosition = position in direction from startingPosition
         
         distance = 0
         while (HasPieceAt(landingPosition))
-            landingPosition = position at direction of landingPosition
+            landingPosition = position in direction from landingPosition
             distance++
         
         if (distance > 0)

@@ -6,13 +6,13 @@
 
 **Projects**
 
-[Mzinga.Core](Mzinga.Core)
+[Mzinga.Viewer](Mzinga.Viewer)
 
 [Mzinga.Engine](Mzinga.Engine)
 
 [Mzinga.Trainer](Mzinga.Trainer)
 
-[Mzinga.Viewer](Mzinga.Viewer)
+[Mzinga.Core](Mzinga.Core)
 
 **Other**
 

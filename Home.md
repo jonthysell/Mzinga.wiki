@@ -1,4 +1,4 @@
-[Mzinga](Mzinga) is an open-source software project to play the board game [Hive](Hive). While you can use Mzinga to play Hive for free on your computer, the primary goal of Mzinga is to build and support a community of developers who want to create Hive-playing AIs.
+Mzinga is an open-source software project to play the board game [Hive](Hive). While you can use Mzinga to play Hive for free on your computer, the primary goal of Mzinga is to build and support a community of developers who want to create Hive-playing AIs.
 
 With that in mind, it is modeled after the chess AI development community, including:
 * A communication protocol for Hive software, the [Universal Hive Protocol](UniversalHiveProtocol), or UHP

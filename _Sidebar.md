@@ -20,4 +20,4 @@
 
 [External Resources](Resources)
 
-[Universal Hive Interface](UniversalHiveInterface)
+[Universal Hive Protocol](UniversalHiveProtocol)

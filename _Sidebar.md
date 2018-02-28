@@ -1,5 +1,7 @@
 **Getting Started**
 
+[Home](Home)
+
 [Hive](Hive)
 
 [Mzinga](Mzinga)

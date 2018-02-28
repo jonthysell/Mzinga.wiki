@@ -4,8 +4,6 @@
 
 [Hive](Hive)
 
-[Mzinga](Mzinga)
-
 **Projects**
 
 [Mzinga.Core](Mzinga.Core)

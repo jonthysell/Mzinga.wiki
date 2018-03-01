@@ -18,4 +18,6 @@
 
 [External Resources](Resources)
 
+[Perft](Perft)
+
 [Universal Hive Protocol](UniversalHiveProtocol)

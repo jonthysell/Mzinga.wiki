@@ -12,7 +12,3 @@ Emulating that, Mzinga proposes dividing Hive software into engines and viewers,
 * [Mzinga.Viewer](Mzinga.Viewer): a UHP-compatible game viewer for Windows
 
 Checkout the links on the sidebar for more information.
-
-Mzinga Copyright (c) 2015-2018 Jon Thysell.
-
-Hive Copyright (c) 2010 Gen42 Games. Mzinga is in no way associated with or endorsed by Gen42 Games. To learn more about Hive, see http://www.hivegame.com.

@@ -16,6 +16,8 @@ After the first two turns, as Queens can come into play and pieces can not only 
 
 ## Perft Results (Initial Position) ##
 
+Unless otherwise noted, all of these numbers were calculated using Mzinga following the notes below.
+
 | Depth |       Base Nodes |      Base+M |        Base+L |       Base+P |      Base+ML |      Base+MP |      Base+LP |      Base+MLP |
 |------:|-----------------:|-------------:|-------------:|-------------:|-------------:|-------------:|-------------:|--------------:|
 |     0 |                1 |            1 |            1 |            1 |            1 |            1 |            1 |             1 |

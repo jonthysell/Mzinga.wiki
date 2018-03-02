@@ -6,7 +6,7 @@ To calculate the "perft result" one walks (plays) the tree of every possible leg
 
 By definition, perft(0) = 1, since if you don't play any moves, you only have the same board position you started with.
 
-Now, following the rules of Hive as implemented by Mzinga (see below), for a new game with no expansion pieces at the "initial position", White has four options (place either a Beetle, a Grasshopper, a Spider, or an Ant).
+Now, following the rules of Hive as implemented by Mzinga (see notes below), for a new game with no expansion pieces at the "initial position", White has four options (place either a Beetle, a Grasshopper, a Spider, or an Ant).
 
 Therefore with four possible board positions after one turn, perft(1) = 4.
 
@@ -14,35 +14,50 @@ After that first turn, Black can also respond with either a Beetle, a Grasshoppe
 
 After the first two turns, as Queens can come into play and pieces can not only be placed but also moved, calculating perft by hand becomes much more difficult.
 
+## Perft Results ##
+
+| Depth |     Nodes (Base) | Nodes (Base+M) | Nodes (Base+L) | Nodes (Base+P) |
+|------:|-----------------:|:--------------:|:--------------:|:--------------:|
+|     0 |                1 |              1 |              1 |              1 |
+|     1 |                4 |              5 |              5 |              5 |
+|     2 |               96 |            150 |            150 |            150 |
+|     3 |            1,440 |        _2,610_ |        _2,610_ |        _2,610_ |
+|     4 |         _21,600_ |       _45,414_ |       _45,414_ |       _45,414_ |
+|     5 |        _516,240_ |    _1,252,800_ |    _1,252,800_ |    _1,255,932_ |
+|     6 |     _12,219,480_ |   _34,233,432_ |   _34,233,672_ |   _34,395,984_ |
+|     7 |    _181,641,900_ |                |                |                |
+|     8 |  _2,657,392,800_ |                |                |                |
+|     9 | _99,375,893,436_ |                |                |                |
+
+Note: Numbers in italics have not been independently verified.
+
 ## Performance Comparisons ##
 
 Another important use for perft is to determine how quickly an engine can calculate the number of valid moves at any position. By timing how long it takes to calculate a perft result, one can do engine-to-engine performance comparisons, which is usually reported in thousands of nodes visited per second (KN/s).
 
-## Mzinga Perft Results ##
+### Initial Position (no expansions) ###
+
+| Depth |             Nodes |    Time** | Speed (KN/s)** |
+|------:|------------------:|----------:|---------------:|
+|     0 |                 1 |       0ms |        &infin; |
+|     1 |                 4 |       4ms |            1.0 |
+|     2 |                96 |      14ms |            6.9 |
+|     3 |             1,440 |       1ms |        1,440.0 |
+|     4 |            21,600 |       5ms |        4,320.0 |
+|     5 |           516,240 |     114ms |        4,528.4 |
+|     6 |        12,219,480 |   2,310ms |        5,289.8 |
+|     7 |       181,641,900 |       55s |        3,316.1 |
+|     8 |     2,657,392,800 |    14m23s |        3,078.7 |
+|     9 |    99,375,893,436 |     7h22m |        3,743.6 |
+
+**: Calculated with Mzinga v0.9.18044.0429 on an AMD Ryzen 7 1700X (8 cores @ 3.40GHz) with 32GB RAM.
+
+### Mzinga Perft Notes ###
 
 Mzinga follows these rules when generating moves:
 1. The Queen Bee cannot be played on a player's first turn.
 2. If a player has multiple bugs of the same type in their hand, then only one is used to calculate the number of valid placements. Ie. if you have two ants in your hand, and five open positions to place a bug, you have five valid moves, not ten.
 3. A player can only Pass if there are no other legal moves, and then that Pass counts as one move for the purposes of calculating perft.
-
-### Initial Position (no expansions) ###
-
-| Depth |             Nodes | Confirmed* |    Time** | Speed (KN/s)** |
-|------:|------------------:|:----------:|----------:|---------------:|
-|     0 |                 1 |    Yes     |       0ms |        &infin; |
-|     1 |                 4 |    Yes     |       4ms |            1.0 |
-|     2 |                96 |    Yes     |      14ms |            6.9 |
-|     3 |             1,440 |    Yes     |       1ms |        1,440.0 |
-|     4 |            21,600 |     No     |       5ms |        4,320.0 |
-|     5 |           516,240 |     No     |     114ms |        4,528.4 |
-|     6 |        12,219,480 |     No     |   2,310ms |        5,289.8 |
-|     7 |       181,641,900 |     No     |       55s |        3,316.1 |
-|     8 |     2,657,392,800 |     No     |    14m23s |        3,078.7 |
-|     9 |    99,375,893,436 |     No     |     7h22m |        3,743.6 |
-
-*: Confirmed means the number of nodes have been independently calculated without Mzinga.
-
-**: Calculated with Mzinga v0.9.18044.0429 on an AMD Ryzen 7 1700X (8 cores @ 3.40GHz) with 32GB RAM.
 
 ### External References: ###
 

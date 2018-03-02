@@ -14,7 +14,7 @@ After that first turn, Black can also respond with either a Beetle, a Grasshoppe
 
 After the first two turns, as Queens can come into play and pieces can not only be placed but also moved, calculating perft by hand becomes much more difficult.
 
-## Perft Results ##
+## Perft Results (Initial Position) ##
 
 | Depth |       Base Nodes |      Base+M |        Base+L |       Base+P |      Base+ML |      Base+MP |      Base+LP |      Base+MLP |
 |------:|-----------------:|-------------:|-------------:|-------------:|-------------:|-------------:|-------------:|--------------:|
@@ -35,7 +35,7 @@ Note: Numbers in italics have not been independently verified.
 
 Another important use for perft is to determine how quickly an engine can calculate the number of valid moves at any position. By timing how long it takes to calculate a perft result, one can do engine-to-engine performance comparisons, which is usually reported in thousands of nodes visited per second (KN/s).
 
-### Initial Position (no expansions) ###
+### Base Initial Position ###
 
 | Depth |             Nodes |    Time** | Speed (KN/s)** |
 |------:|------------------:|----------:|---------------:|

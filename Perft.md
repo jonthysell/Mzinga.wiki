@@ -2,11 +2,11 @@ Perft is a heuristic for testing a game engine's valid move generator, developed
 
 To calculate the "perft result" one walks (plays) the tree of every possible legal move to a certain ply (turn) depth and counts the number of leaf nodes (final positions). The results can then be compared against a pre-computed table to validate that the engine is generating the correct number of legal moves at each board position.
 
-## Example ##
+## Initial Position Example ##
 
 By definition, perft(0) = 1, since if you don't play any moves, you only have the same board position you started with.
 
-Now, following the rules of Hive as implemented by Mzinga (see notes below), for a new game with no expansion pieces at the "initial position", White has four options (place either a Beetle, a Grasshopper, a Spider, or an Ant).
+Now, following the rules of Hive as implemented by Mzinga (see notes below), for a new game with no expansion pieces at the initial position, White has four options (place either a Beetle, a Grasshopper, a Spider, or an Ant).
 
 Therefore with four possible board positions after one turn, perft(1) = 4.
 
@@ -35,7 +35,7 @@ Note: Numbers in italics have not been independently verified.
 
 Another important use for perft is to determine how quickly an engine can calculate the number of valid moves at any position. By timing how long it takes to calculate a perft result, one can do engine-to-engine performance comparisons, which is usually reported in thousands of nodes visited per second (KN/s).
 
-### Base Initial Position ###
+### Mzinga Base Perft Performance (Initial Position) ###
 
 | Depth |             Nodes |    Time** | Speed (KN/s)** |
 |------:|------------------:|----------:|---------------:|

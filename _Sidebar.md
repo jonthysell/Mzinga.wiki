@@ -6,6 +6,8 @@
 
 **Projects**
 
+[Universal Hive Protocol](UniversalHiveProtocol)
+
 [Mzinga.Viewer](Mzinga.Viewer)
 
 [Mzinga.Engine](Mzinga.Engine)
@@ -15,8 +17,6 @@
 [Mzinga.Core](Mzinga.Core)
 
 **Other**
-
-[Universal Hive Protocol](UniversalHiveProtocol)
 
 [Perft](Perft)
 

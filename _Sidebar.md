@@ -14,8 +14,6 @@
 
 [Mzinga.Trainer](Mzinga.Trainer)
 
-[Mzinga.Core](Mzinga.Core)
-
 **Other**
 
 [Perft](Perft)

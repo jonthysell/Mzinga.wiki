@@ -46,7 +46,7 @@ The `newgame` command starts a new game should return a board string.
 
     play Move
 
-The `play` command plays the specified Move and should return the updated board string.
+The `play` command plays the specified move string and should return the updated board string.
 
 *Example:*
 
@@ -60,6 +60,19 @@ The `play` command plays the specified Move and should return the updated board 
 ### pass ###
 
 ### validmoves ###
+
+    validmoves
+
+The `validmoves` command returns a semi-colon separated list of move strings for every valid move.
+
+*Example:*
+
+    newgame
+    Base;NotStarted;White[1]
+    ok
+    validmoves
+    WS1[0,0,0];WB1[0,0,0];WG1[0,0,0];WA1[0,0,0]
+    ok
 
 ### bestmove ###
 

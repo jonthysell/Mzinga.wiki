@@ -96,7 +96,7 @@ When using `bestmove time`, `MaxTime` is the engine's time limit to think, and i
     WS1[0,0,0]
     ok
 
-When using `bestmove depth`, `MaxDepth` is the number of plies (turns) to look ahead, and should be a non-negative integer value.
+When using `bestmove depth`, `MaxDepth` is the number of plies (moves or turns) to look ahead, and should be a non-negative integer value.
 
 *Example with a two ply limit:*
 
@@ -108,5 +108,33 @@ When using `bestmove depth`, `MaxDepth` is the number of plies (turns) to look a
     ok
 
 ### undo ###
+
+    undo [MovesToUndo]
+
+The `undo` command asks the engine to undo one or more previous moves and should return the updated board string if successful.
+
+*Example without MovesToUndo:*
+
+    newgame
+    Base;NotStarted;White[1]
+    ok
+    play WS1[0,0,0]
+    Base;InProgress;Black[1];WS1[0,0,0]
+    ok
+    undo
+    Base;NotStarted;White[1]
+    ok
+
+*Example with MovesToUndo:*
+
+    newgame
+    Base;NotStarted;White[1]
+    ok
+    play WS1[0,0,0]
+    Base;InProgress;Black[1];WS1[0,0,0]
+    ok
+    undo 1
+    Base;NotStarted;White[1]
+    ok
 
 ### history ###

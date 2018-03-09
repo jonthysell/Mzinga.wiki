@@ -16,7 +16,7 @@
 
     info
 
-The `info` command returns the engine's identifier string.
+The `info` command asks the engine to return its identifier string.
 
 *Example:*
 
@@ -28,7 +28,7 @@ The `info` command returns the engine's identifier string.
 
     newgame [GameType]
 
-The `newgame` command starts a new game should return a board string.
+The `newgame` command asks the engine to start a new game should return a board string.
 
 *Example without GameType:*
 
@@ -46,7 +46,7 @@ The `newgame` command starts a new game should return a board string.
 
     play Move
 
-The `play` command tries to play the specified move string and should return the updated board string if successful.
+The `play` command asks to engine to play the specified move string and should return the updated board string if successful.
 
 *Example:*
 
@@ -59,11 +59,15 @@ The `play` command tries to play the specified move string and should return the
 
 ### pass ###
 
+    pass
+
+The `pass` command asks the engine to play a pass move and should return the updated board string if successful.
+
 ### validmoves ###
 
     validmoves
 
-The `validmoves` command returns a semi-colon separated list of move strings for every valid move.
+The `validmoves` command asks the engine for every valid move for the current board, returned as a semi-colon separated list of move strings.
 
 *Example:*
 
@@ -75,6 +79,24 @@ The `validmoves` command returns a semi-colon separated list of move strings for
     ok
 
 ### bestmove ###
+
+    bestmove time MaxTime
+    bestmove depth MaxDepth
+
+The `bestmove` command asks the engine's AI for the best move on the current board with the specified depth or time limit, and returns the move string for that move. The engine may optionally return moves incrementally as it thinks, as long as each move string is presented on its own line.
+
+When using `bestmove time`,  `axTime` should be in the format `hh:mm:ss`.
+
+*Example:*
+
+    newgame
+    Base;NotStarted;White[1]
+    ok
+    bestmove time 00:00:05
+    WS1[0,0,0]
+    ok
+
+
 
 ### undo ###
 

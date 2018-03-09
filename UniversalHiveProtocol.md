@@ -138,3 +138,7 @@ The `undo` command asks the engine to undo one or more previous moves and should
     ok
 
 ### history ###
+
+    history
+
+

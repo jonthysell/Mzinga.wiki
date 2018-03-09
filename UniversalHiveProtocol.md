@@ -61,7 +61,7 @@ The `play` command asks to engine to play the specified move string and should r
 
     pass
 
-The `pass` command asks the engine to play a pass move and should return the updated board string if successful.
+The `pass` command asks the engine to play a pass move and should return the updated board string if successful. It is the equivalent of `play PASS`.
 
 ### validmoves ###
 
@@ -85,9 +85,9 @@ The `validmoves` command asks the engine for every valid move for the current bo
 
 The `bestmove` command asks the engine's AI for the best move on the current board with the specified depth or time limit, and returns the move string for that move. The engine may optionally return moves incrementally as it thinks, as long as each move string is presented on its own line.
 
-When using `bestmove time`,  `axTime` should be in the format `hh:mm:ss`.
+When using `bestmove time`, `MaxTime` is the engine's time limit to think, and it should be in the format `hh:mm:ss`.
 
-*Example:*
+*Example with a 5 second time limit:*
 
     newgame
     Base;NotStarted;White[1]
@@ -96,7 +96,16 @@ When using `bestmove time`,  `axTime` should be in the format `hh:mm:ss`.
     WS1[0,0,0]
     ok
 
+When using `bestmove depth`, `MaxDepth` is the number of plies (turns) to look ahead, and should be a non-negative integer value.
 
+*Example with a two ply limit:*
+
+    newgame
+    Base;NotStarted;White[1]
+    ok
+    bestmove depth 2
+    WS1[0,0,0]
+    ok
 
 ### undo ###
 

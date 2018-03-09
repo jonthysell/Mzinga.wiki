@@ -14,6 +14,8 @@
 
 ### info ###
 
+    info
+
 The `info` command returns the engine's identifier string.
 
 *Example:*
@@ -41,6 +43,19 @@ The `newgame` command starts a new game should return a board string.
     ok
 
 ### play ###
+
+    play Move
+
+The `play` command plays the specified Move and should return the updated board string.
+
+*Example:*
+
+    newgame
+    Base;NotStarted;White[1]
+    ok
+    play WS1[0,0,0]
+    Base;InProgress;Black[1];WS1[0,0,0]
+    ok
 
 ### pass ###
 

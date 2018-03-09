@@ -141,4 +141,31 @@ The `undo` command asks the engine to undo one or more previous moves and should
 
     history
 
+The `history` command asks the engine to list the history of the moves played so far (with the piece's original position before the move), returned as a semi-colon separated list of strings in the format `PieceString > MoveString`. If there's no history, return a blank line.
 
+*Example with no history:*
+
+    newgame Base
+    Base;NotStarted;White[1]
+    ok
+    history
+
+    ok
+
+*Example with history:*
+
+    newgame Base
+    Base;NotStarted;White[1]
+    ok
+    play WS1[0,0,0]
+    Base;InProgress;Black[1];WS1[0,0,0]
+    ok
+    history
+    WS1[] > WS1[0,0,0]
+    ok
+    play BS1[1,-1,0]
+    Base;InProgress;White[2];WS1[0,0,0];BS1[1,-1,0]
+    ok
+    history
+    WS1[] > WS1[0,0,0];BS1[] > BS1[1,-1,0]
+    ok

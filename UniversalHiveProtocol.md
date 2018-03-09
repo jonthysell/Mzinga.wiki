@@ -46,7 +46,7 @@ The `newgame` command starts a new game should return a board string.
 
     play Move
 
-The `play` command plays the specified move string and should return the updated board string.
+The `play` command tries to play the specified move string and should return the updated board string if successful.
 
 *Example:*
 

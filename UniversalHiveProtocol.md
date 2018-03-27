@@ -8,6 +8,21 @@
 
 ### Components ###
 
+### GameType Strings ###
+
+A GameType string identifies the expansion pieces (if any) available in the current game. All GameType strings start with `Base`, and if there are any expansion pieces, a single `+` and any combination of: `M` for Mosquito, `L` for Ladybug, `P` for Pillbug.
+
+**Examples:**
+
+    Base
+    Base+M
+    Base+L
+    Base+P
+    Base+ML
+    Base+MP
+    Base+LP
+    Base+MLP
+
 ### Board Strings ###
 
 ## Commands ##

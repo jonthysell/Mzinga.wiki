@@ -63,10 +63,10 @@ A TurnString represents which side's turn it is, as well as the turn number. The
 
 **Examples in order of moves:**
 
-    `White[1]`
-    `Black[1]`
-    `White[2]`
-    `Black[2]`
+    White[1]
+    Black[1]
+    White[2]
+    Black[2]
 
 Note that the turn number starts at 1, and that each side gets to play a move before the turn number increments.
 

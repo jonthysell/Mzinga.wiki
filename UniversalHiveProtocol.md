@@ -251,7 +251,7 @@ The `undo` command asks the engine to undo one or more previous moves and should
 
 ## Errors ##
 
-Occasionally a user may input bad command into the engine, and the engine may which to message the user that an error has occurred. The engine should respond with `err` followed by a description of the error, and as with any command, return an `ok`.
+Occasionally a user may input bad command into the engine, and the engine may which to message the user that an error has occurred. The engine should respond with `err` followed by a message string (typically a description of the error), and as with any command, the final line should be an `ok`.
 
 *Example:*
 
@@ -272,3 +272,5 @@ In the special case that the user is trying to play an illegal move, the engine 
     play wQ
     invalidmove You can't play your Queen Bee on your first turn.
     ok
+
+In the event of an error, engines can return multiple output lines of text before the final `ok`. Viewers should display all message strings from `err` or `invalidmove` output lines to the user.

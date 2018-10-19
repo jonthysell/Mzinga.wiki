@@ -28,7 +28,7 @@ The identifier string is given with `id` followed by a space, followed by the na
 
 If the engine does have capabilities to declare, they should be returned as a one-line, semi-colon separated list after the identifier string. Here is the current list of recognized capability flags:
 
-| Flag| Description |
+| Flag | Description |
 |:-|:-|
 |`Mosquito`|The engine supports games with the mosquito expansion piece.|
 |`Ladybug`|The engine supports games with the ladybug expansion piece.|
@@ -158,27 +158,87 @@ The `undo` command asks the engine to undo one or more previous moves and should
 
     options
     options get OptionName
-    options set OptionName NewValue
+    options set OptionName OptionValue
 
-The `options` command asks the engine to list, get, or set options or settings for the engine.
+The `options` command asks the engine to list, get, or set options or settings for the engine. Note that the UHP does not prescribe any particular options that an engine must have - it is perfectly acceptable for an engine to not have any options that can be set by the user.
+
+Using `options` without any parameters should return a list of options. If the engine has no options, it should simply return the standard `ok` line.
+
+*Example for an engine without any options:*
+
+    options
+    ok
+
+Otherwise, engines can expose options in any of the four following types:
+
+| *OptionType* | Description |
+|:-|:-|
+|`bool`|The option is boolean (either `True` or `False`).|
+|`int`|The option is an integer (whole) number within a specified range.|
+|`double`|The option is a floating-point (decimal) number within a specified range.|
+|`enum`|The option is a string from a list of specified strings.|
+
+Using `options` should then return each option on its own line in the following semi-colon separated format:
+
+| *OptionType* | Format
+|:-|:-|
+|`bool`|`OptionName;bool;OptionValue`|
+|`int`|`OptionName;int;OptionValue;MinValue;MaxValue`|
+|`double`|`OptionName;double;OptionValue;MinValue;MaxValue`|
+|`enum`|`OptionName;enum;OptionValue;PossibleValue1;PossibleValue2;PossibleValueN`|
+
+As you can see, all of the lines start with `OptionName;OptionType;OptionValue`. *OptionName* is the name of the option, *OptionType* is the type of the option, and *OptionValue* represents the current value for that option. Note that *OptionName*s must not contain any spaces or semi-colons.
+
+For the `bool` type, the only acceptable values are `True` or `False`. A viewer could choose to represent such options in the UI as check-boxes, toggle switches, etc.
+
+For the `int` and `double` types, *MinValue* and *MaxValue* represent the (inclusive) minimum and maximum values that the option will accept. A viewer could choose to represent such options in the UI as numeric text boxes, sliders, etc.
+
+For the `enum` type, you simply list each possible values separated by a semi-colon. There is no limit to the number of possible values you can specify. A viewer could choose to represent such options in the UI as a drop-down boxes, radio buttons, etc.
+
+*Example with multiple option types:*
+
+    options
+    MaxBranchingFactor;int;500;1;500
+    MaxHelperThreads;enum;Auto;Auto;None;1;2;3;4;5
+    PonderDuringIdle;enum;SingleThreaded;Disabled;SingleThreaded;MultiThreaded
+    TranspositionTableSizeMB;int;32;1;1024
+    ReportIntermediateBestMoves;bool;False
+    ok
+
+
+Using `options get OptionName` should return the same result, but only the line of the single *OptionName* specified.
+
+*Example:*
+
+    options get MaxBranchingFactor
+    MaxBranchingFactor;int;500;1;500
+    ok
+
+Using `options set OptionName OptionValue` should set the value of *OptionName* to *OptionValue* and then return the same single line result.
+
+*Example:*
+
+    options set MaxBranchingFactor 25
+    MaxBranchingFactor;int;25;1;500
+    ok
 
 ## Common String Definitions ##
 
-A variety of string types are used by engine commands, either taken as input parameters or returned as output results.
+The following string types are used by multiple engine commands, either taken as input parameters or returned as output results.
 
 ### GameString ###
 
-A *GameString* describes the complete state of the game. It is composed of various other strings joined by semi-colons. It should start as follows:
+A *GameString* describes the complete state of the game. It is composed of various other strings joined by semi-colons, and is intended to include all of the information a viewer needs to display the game to the user. It should start as follows:
 
-    GameTypeString;BoardStateString;TurnString
+    GameTypeString;GameStateString;TurnString
 
 After that there should be a semi-colon followed by a semi-colon separated list of [MoveString](#movestring)s for every move that has occurred so far in the game.
 
-    GameTypeString;BoardStateString;TurnString;MoveString1;MoveString2;MoveStringN
+    GameTypeString;GameStateString;TurnString;MoveString1;MoveString2;MoveStringN
 
 Note that there should be no trailing semi-colon at the end of the *GameString*.
 
-**Examples:**
+*Examples:*
 
     Base;NotStarted;White[1]
     Base;InProgress;Black[1];wS1
@@ -188,7 +248,7 @@ Note that there should be no trailing semi-colon at the end of the *GameString*.
 
 A *GameTypeString* identifies the expansion pieces (if any) available in the current game. All *GameTypeString*s start with `Base`, and if there are any expansion pieces, a single `+` and any combination of: `M` for Mosquito, `L` for Ladybug, `P` for Pillbug.
 
-**Examples:**
+*Examples:*
 
     Base
     Base+M
@@ -199,11 +259,11 @@ A *GameTypeString* identifies the expansion pieces (if any) available in the cur
     Base+LP
     Base+MLP
 
-### BoardStateString ###
+### GameStateString ###
 
-A *BoardStateString* represents whether the game is in progress or not, and can be any of the following values:
+A *GameStateString* represents whether the game is in progress or not, and can be any of the following values:
 
-| *BoardStateString* | Description |
+| *GameStateString* | Description |
 |:-|:-|
 |`NotStarted`|The game has not started, no moves have been made.|
 |`InProgress`|The game is in progress, at least one move has been made.|
@@ -215,7 +275,7 @@ A *BoardStateString* represents whether the game is in progress or not, and can 
 
 A *TurnString* represents which side's turn it is, as well as the turn number. The string starts with the color of the current side's turn, `White` or `Black`. After that is the turn number inside of square brackets `[` and `]`.
 
-**Examples in order of moves:**
+*Examples in order of moves:*
 
     White[1]
     Black[1]
@@ -228,7 +288,7 @@ Note that the turn number starts at 1, and that each side gets to play a move be
 
 A *MoveString* represents a piece to be moved and the destination position on the board where the piece should be moved to. UHP uses the (de-facto) [standard move notation developed by BoardSpace](http://www.boardspace.net/english/about_hive_notation.html). The notation assumes you're looking down at the board and that the top of the pieces are pointed (not flat).
 
-The string starts with the piece to move's short name, followed by a space, followed by a position relative to another piece on the board. This relative position is given by listing the other piece (near the destination), and (usually) prepending or appending one of three relative direction indicators: - / \.
+The string starts with the piece to move's short name, followed by a space, followed by a position relative to another piece on the board. This relative position is given by listing the other piece (near the destination), and (usually) prepending or appending one of three relative direction indicators: - / \
 
 | *MoveString* | Description |
 |:-|:-|

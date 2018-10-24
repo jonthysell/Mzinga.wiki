@@ -2,6 +2,7 @@
 
 **Table of Contents**
 * [Introduction](#introduction)
+* [Engines and Viewers](#engines-and-viewers)
 * [Engine Commands](#engine-commands)
 * [Common String Definitions](#common-string-definitions)
 * [Error Handling](#error-handling)
@@ -10,9 +11,43 @@
 
 The Universal Hive Protocol (UHP) is an open communication protocol for software versions of the board game [Hive](https://gen42.com/games/hive). The UHP is inspired by the [Universal Chess Interface](http://support.stockfishchess.org/kb/advanced-topics/uci-protocol) and [Chess Engine Communication](https://www.gnu.org/software/xboard/engine-intf.html) protocols used by chess software.
 
+The goal of the UHP is to provide an easy method for developers to make their Hive-playing software inter-compatible with other Hive-playing software.
+
+## Engines and Viewers ##
+
+The UHP starts by distinguishing between two primary types of software: engines and viewers. Each has their own responsibilities and rely on the UHP to communicate with one another. Broadly speaking, an engine is the program that understands how to play a game of Hive, while a viewer is a program that makes it easy for humans to interact with an engine.
+
+### UHP Engines ###
+
+A UHP-compliant engine is responsible for all of the logic necessary to play a complete game of Hive.
+
+This means knowing the current state of the game, including:
+
+* What the hive currently looks like (what pieces are where)
+* Whose turn it is
+* What moves are valid
+* What is the history of moves already played
+* Whether or not the game is over
+
+An engine must also be able to have actions taken upon it, including:
+
+* Starting a new game
+* Playing moves 
+* Undoing moves
+
+Lastly, a UHP-compliant engine must be able to recommend a "best" move to be played, given the current state of the game.
+
+In total, a user should be able to play a complete game of Hive with nothing but a UHP-compliant engine. More specifically, an engine is UHP-compliant if it implements all of the responsibilities listed above (and a little bit more) by accepting specific textual [Engine Commands](#engine-commands) as input and returning the the correct textual output.
+
+Typically (but not necessarily), a UHP-compliant engine is provided as simple command-line application that takes in the commands from the standard input and outputs the correct result to the standard output.
+
+### UHP Viewers ###
+
+A UHP-compliant viewer is responsible for providing a human-friendly interface for players to interact with a UHP-compliant engine.
+
 ## Engine Commands ##
 
-Engine commands are formatted as a single command keyword followed by zero or more command parameters. To be fully UHP-compliant, an engines must implement all of the commands as specified in this section.
+Engine commands are formatted as a single command keyword followed by zero or more command parameters. To be fully UHP-compliant, a engine must implement all of the commands as specified in this section.
 
 Most commands output one or more lines of result text, but all must output `ok` on a new line after completion to signal that completion back to the viewer.
 

@@ -8,6 +8,8 @@
 
 ## Introduction ##
 
+The Universal Hive Protocol (UHP) is an open communication protocol for software versions of the board game [Hive](https://gen42.com/games/hive). The UHP is inspired by the [Universal Chess Interface](http://support.stockfishchess.org/kb/advanced-topics/uci-protocol) and [Chess Engine Communication](https://www.gnu.org/software/xboard/engine-intf.html) protocols used by chess software.
+
 ## Engine Commands ##
 
 Engine commands are formatted as a single command keyword followed by zero or more command parameters. To be fully UHP-compliant, an engines must implement all of the commands as specified in this section.

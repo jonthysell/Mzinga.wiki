@@ -2,7 +2,7 @@
 
 **Table of Contents**
 * [Introduction](#introduction)
-* [Engines and Viewers](#engines-and-viewers)
+* [Engines vs Viewers](#engines-vs-viewers)
 * [Engine Commands](#engine-commands)
 * [Common String Definitions](#common-string-definitions)
 * [Error Handling](#error-handling)
@@ -13,7 +13,7 @@ The Universal Hive Protocol (UHP) is an open communication protocol for software
 
 The goal of the UHP is to provide an easy method for developers to make their Hive-playing software inter-compatible with other Hive-playing software.
 
-## Engines and Viewers ##
+## Engines vs Viewers ##
 
 The UHP starts by distinguishing between two primary types of software: engines and viewers. Each has their own responsibilities and rely on the UHP to communicate with one another. Broadly speaking, an engine is the program that understands how to play a game of Hive, while a viewer is a program that makes it easy for humans to interact with an engine.
 
@@ -43,7 +43,27 @@ Typically (but not necessarily), a UHP-compliant engine is provided as simple co
 
 ### UHP Viewers ###
 
-A UHP-compliant viewer is responsible for providing a human-friendly interface for players to interact with a UHP-compliant engine.
+A UHP-compliant viewer is responsible for providing a human-friendly interface for players to interact with one or more UHP-compliant engines.
+
+This means displaying the state of the game, including:
+
+* Displaying a graphical representation of the hive
+* Displaying each player's reserve pieces (in hand)
+* Displaying whose turn it is
+* Displaying the history of moves so far
+* Displaying whether or not the game is over
+
+A viewer must also take input from the player, including:
+
+* Allowing players to start a new game
+* Allowing players to specify their next move
+* Allowing players to specify that they wish to undo a move
+
+Lastly, a viewer should allow the user to specify that one or both players should be played automatically "by the computer".
+
+In total, a viewer acts not only as a convenient interface for an engine, but should rely entirely on the engine for managing the state of the game. More specifically, a viewer is UHP-compliant if it implements all of the responsibilities listed above by taking user input and sending the specific textual [Engine Commands](#engine-commands) to an engine, and using the engine's output to update the interface.
+
+Typically (but not necessarily), a UHP-compliant viewer is provided as graphical application that, given a command-line UHP-compliant engine, takes user inputs (in the forms of mouse clicks, taps, or key presses) sends the correct commands to the standard input of the engine, then, reading the engine's standard output, makes the appropriate updates to the display.
 
 ## Engine Commands ##
 

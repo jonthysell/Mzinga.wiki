@@ -345,7 +345,26 @@ Note that the turn number starts at 1, and that each side gets to play a move be
 
 A *MoveString* represents a piece to be moved and the destination position on the board where the piece should be moved to. UHP uses the (de-facto) [standard move notation developed by BoardSpace](http://www.boardspace.net/english/about_hive_notation.html). The notation assumes you're looking down at the board and that the top of the pieces are pointed (not flat).
 
-The string starts with the piece to move's short name, followed by a space, followed by a position relative to another piece on the board. This relative position is given by listing the other piece (near the destination), and (usually) prepending or appending one of three relative direction indicators: - / \
+The string starts with the piece to move's short name, followed by a space, followed by a position relative to another piece on the board. The piece's short name is simply the piece's color `w` for white or `b` for black, followed by the first letter of the piece, and a number for the bug types that a player has more than one of.
+
+| Short Name | Description |
+|:-|:-|
+|`wQ` `bQ`|The player's Queen Bee piece.|
+|`wS1` `bS1`|The player's first Spider piece played.|
+|`wS2` `bS2`|The player's second Spider piece played.|
+|`wB1` `bB1`|The player's first Beetle piece played.|
+|`wB2` `bB2`|The player's second Beetle piece played.|
+|`wG1` `bG1`|The player's first Grasshopper piece played.|
+|`wG2` `bG2`|The player's second Grasshopper piece played.|
+|`wG3` `bG3`|The player's third Grasshopper piece played.|
+|`wA1` `bA1`|The player's first Soldier Ant piece played.|
+|`wA2` `bA2`|The player's second Soldier Ant piece played.|
+|`wA3` `bA3`|The player's third Soldier Ant piece played.|
+|`wM` `bM`|The player's Mosquito expansion piece.|
+|`wL` `bL`|The player's Ladybug expansion piece.|
+|`wP` `bP`|The player's Pillbug expansion piece.|
+
+The relative position is given by listing the other piece's short name (near the destination), and (usually) prepending or appending one of three relative direction indicators: - / \
 
 | *MoveString* | Description |
 |:-|:-|

@@ -3,6 +3,21 @@
 * [BoardGameGeek Hive Forum](https://boardgamegeek.com/forums/thing/2655/hive)
 * ['Play Hive Like A Champion' Book](http://www.playhivelikeachampion.com/)
 
+## Hive Software ##
+
+### Official ###
+* [Hive | BlueLine Game Studios](http://bluelinegamestudios.com/hive-game/) (Windows/Mac/Linux)
+* [Hive with AI](https://play.google.com/store/apps/details?id=com.jb.hive.android) (Android)
+
+### Other ###
+* [Hive at Boardspace.net](http://www.boardspace.net/english/about_hive.html) (Windows/Mac/Linux/Android/iOS)
+* [Hive &bull; Board Game Arena](https://en.boardgamearena.com/#!gamepanel?game=hive) (Web)
+* [Hive Game Reviewer](https://archive.codeplex.com/?p=hivegamereviewer) (Windows)
+* [Hive (corlio)](https://corlio.github.io/hive/) (Web)
+* [Hive_Game (Plinz)](https://github.com/Plinz/Hive_Game)
+* [The Hive (jclopes)](https://github.com/jclopes/hive)
+* [HiveMind (cmelchior)](https://github.com/cmelchior/hivemind)
+
 ## Programming AI ##
 * [Chess Programming Wiki](https://www.chessprogramming.org/)
 * [ECGC 2013 - Turn Based AI - Blue Line Game Studios](https://www.youtube.com/watch?v=gbNG2ynsu2w)

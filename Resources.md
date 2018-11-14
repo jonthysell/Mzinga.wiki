@@ -12,6 +12,8 @@
 ### Other ###
 * [Hive at Boardspace.net](http://www.boardspace.net/english/about_hive.html) (Windows/Mac/Linux/Android/iOS)
 * [Hive &bull; Board Game Arena](https://en.boardgamearena.com/#!gamepanel?game=hive) (Web)
+* [Bugs AI for Hive®](http://bugs.pacejo.net/) (Web)
+* [Play Hive](https://playhive.herokuapp.com/) (Web)
 * [Hive Game Reviewer](https://archive.codeplex.com/?p=hivegamereviewer) (Windows)
 * [Hive (corlio)](https://corlio.github.io/hive/) (Web)
 * [Hive_Game (Plinz)](https://github.com/Plinz/Hive_Game)

@@ -100,11 +100,13 @@ If the engine does have capabilities to declare, they should be returned as a on
 
 ### newgame ###
 
-    newgame [GameTypeString]
+    newgame
+    newgame GameTypeString
+    newgame GameString
 
-The `newgame` command asks the engine to start a new game should return a [GameString](#gamestring). The [GameTypeString](#gametypestring) parameter is optional, and if it's omitted, the engine should default to a base game with no expansion pieces.
+The `newgame` command asks the engine to start a new base game with no expansion pieces and should return a [GameString](#gamestring). If a [GameTypeString](#gametypestring) parameter is provided, the engine should start a new game of the type specified. If a [GameString](#gamestring) parameter is provided, the engine should load the exact game as specified.
 
-*Example without GameTypeString:*
+*Example without parameters:*
 
     newgame
     Base;NotStarted;White[1]
@@ -114,6 +116,12 @@ The `newgame` command asks the engine to start a new game should return a [GameS
 
     newgame Base+MLP
     Base+MLP;NotStarted;White[1]
+    ok
+
+*Example with GameString:*
+
+    newgame Base;InProgress;White[3];wS1;bG1 -wS1;wA1 wS1/;bG2 /bG1
+    Base;InProgress;White[3];wS1;bG1 -wS1;wA1 wS1/;bG2 /bG1
     ok
 
 ### play ###

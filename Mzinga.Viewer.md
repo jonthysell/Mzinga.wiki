@@ -1,4 +1,4 @@
-![Mzinga.Viewer Screenshot](https://jonthysell.files.wordpress.com/2018/10/mzingascreenshot.png)
+![Mzinga.Viewer Screenshot](https://jonthysell.files.wordpress.com/2018/11/mzingascreenshot.png)
 
 Mzinga.Viewer.exe is Mzinga's viewer, a graphical application which can drive [Mzinga.Engine](Mzinga.Engine) (or any engine that implements the specifications of the [Universal Hive Protocol](UniversalHiveProtocol)).
 

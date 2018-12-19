@@ -19,6 +19,7 @@
 * [Hive_Game (Plinz)](https://github.com/Plinz/Hive_Game)
 * [The Hive (jclopes)](https://github.com/jclopes/hive)
 * [HiveMind (cmelchior)](https://github.com/cmelchior/hivemind)
+* [Hive-bga2bs (DavidEGx)](https://github.com/DavidEGx/Hive-bga2bs)
 
 ## Programming AI ##
 * [Chess Programming Wiki](https://www.chessprogramming.org/)

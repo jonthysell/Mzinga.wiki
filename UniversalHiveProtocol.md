@@ -247,12 +247,12 @@ Using `options` should then return each option on its own line in the following 
 
 | *OptionType* | Format
 |:-|:-|
-|`bool`|`OptionName;bool;OptionValue`|
-|`int`|`OptionName;int;OptionValue;MinValue;MaxValue`|
-|`double`|`OptionName;double;OptionValue;MinValue;MaxValue`|
-|`enum`|`OptionName;enum;OptionValue;PossibleValue1;PossibleValue2;PossibleValueN`|
+|`bool`|`OptionName;bool;OptionValue;DefaultValue`|
+|`int`|`OptionName;int;OptionValue;DefaultValue;MinValue;MaxValue`|
+|`double`|`OptionName;double;OptionValue;DefaultValue;MinValue;MaxValue`|
+|`enum`|`OptionName;enum;OptionValue;DefaultValue;PossibleValue1;PossibleValue2;PossibleValueN`|
 
-As you can see, all of the lines start with `OptionName;OptionType;OptionValue`. *OptionName* is the name of the option, *OptionType* is the type of the option, and *OptionValue* represents the current value for that option. Note that *OptionName*s must not contain any spaces or semi-colons.
+As you can see, all of the lines start with `OptionName;OptionType;OptionValue;DefaultValue`. *OptionName* is the name of the option, *OptionType* is the type of the option, *OptionValue* represents the current value for that option, and *DefaultValue* represents the default value for the option. Note that *OptionName*s must not contain any spaces or semi-colons.
 
 For the `bool` type, the only acceptable values are `True` or `False`. A viewer could choose to represent such options in the UI as check-boxes, toggle switches, etc.
 
@@ -263,11 +263,11 @@ For the `enum` type, you simply list each possible values separated by a semi-co
 *Example with multiple option types:*
 
     options
-    MaxBranchingFactor;int;500;1;500
-    MaxHelperThreads;enum;Auto;Auto;None;1;2;3;4;5
-    PonderDuringIdle;enum;SingleThreaded;Disabled;SingleThreaded;MultiThreaded
-    TranspositionTableSizeMB;int;32;1;1024
-    ReportIntermediateBestMoves;bool;False
+    MaxBranchingFactor;int;500;500;1;500
+    MaxHelperThreads;enum;Auto;Auto;Auto;None;1;2;3;4;5
+    PonderDuringIdle;enum;SingleThreaded;SingleThreaded;Disabled;SingleThreaded;MultiThreaded
+    TranspositionTableSizeMB;int;32;32;1;1024
+    ReportIntermediateBestMoves;bool;False;False
     ok
 
 
@@ -276,7 +276,7 @@ Using `options get OptionName` should return the same result, but only the line 
 *Example:*
 
     options get MaxBranchingFactor
-    MaxBranchingFactor;int;500;1;500
+    MaxBranchingFactor;int;500;500;1;500
     ok
 
 Using `options set OptionName OptionValue` should set the value of *OptionName* to *OptionValue* and then return the same single line result.
@@ -284,7 +284,7 @@ Using `options set OptionName OptionValue` should set the value of *OptionName* 
 *Example:*
 
     options set MaxBranchingFactor 25
-    MaxBranchingFactor;int;25;1;500
+    MaxBranchingFactor;int;25;500;1;500
     ok
 
 ## Common String Definitions ##

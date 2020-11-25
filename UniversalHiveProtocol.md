@@ -37,7 +37,7 @@ An engine must also be able to have actions taken upon it, including:
 
 Lastly, a UHP-compliant engine must be able to recommend a "best" move to be played, given the current state of the game.
 
-In total, a user should be able to play a complete game of Hive with nothing but a UHP-compliant engine. More specifically, an engine is UHP-compliant if it implements all of the responsibilities listed above (and a little bit more) by accepting specific textual [Engine Commands](#engine-commands) as input and returning the the correct textual output.
+In total, a user should be able to play a complete game of Hive with nothing but a UHP-compliant engine. More specifically, an engine is UHP-compliant if it implements all of the responsibilities listed above (and a little bit more) by accepting specific textual [Engine Commands](#engine-commands) as input and returning the correct textual output.
 
 Typically (but not necessarily), a UHP-compliant engine is provided as simple command-line application that takes in the commands from the standard input and outputs the correct result to the standard output.
 

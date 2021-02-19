@@ -16,6 +16,8 @@
 
 **Other**
 
+[Building Mzinga](BuildingMzinga)
+
 [Perft](Perft)
 
 [External Resources](Resources)

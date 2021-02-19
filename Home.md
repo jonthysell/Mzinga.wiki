@@ -8,7 +8,7 @@ That way, if you want to build a chess AI, you can simply build an engine that s
 
 Emulating that, Mzinga also proposes dividing Hive software into engines and viewers, with the [Universal Hive Protocol](UniversalHiveProtocol) (UHP) for communication. Setting the stage, Mzinga provides:
 
-* [Mzinga.Engine](Mzinga.Engine): a UHP-compatible game engine for Windows
-* [Mzinga.Viewer](Mzinga.Viewer): a UHP-compatible game viewer for Windows
+* [MzingaEngine](MzingaEngine): a UHP-compatible game engine for Windows
+* [MzingaViewer](MzingaViewer): a UHP-compatible game viewer for Windows
 
 Checkout the links on the sidebar for more information.

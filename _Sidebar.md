@@ -8,11 +8,11 @@
 
 [Universal Hive Protocol](UniversalHiveProtocol)
 
-[Mzinga.Viewer](Mzinga.Viewer)
+[MzingaViewer](MzingaViewer)
 
-[Mzinga.Engine](Mzinga.Engine)
+[MzingaEngine](MzingaEngine)
 
-[Mzinga.Trainer](Mzinga.Trainer)
+[MzingaTrainer](MzingaTrainer)
 
 **Other**
 

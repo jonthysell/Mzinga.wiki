@@ -1,0 +1,1 @@
+MzingaTrainer is a command-line utility with the goal to improve Mzinga's AI. Through it you can generate randomized AI profiles and execute AI vs. AI battles.

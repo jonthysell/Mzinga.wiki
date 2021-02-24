@@ -80,7 +80,7 @@ The `info` command asks the engine to return its identifier string, optionally f
 The identifier string is given with `id` followed by a space, followed by the name of the engine. For an engine with no capabilities to declare, the result of the `info` command might look like this:
 
     info
-    id Mzinga.Engine v1.0
+    id MzingaEngine v0.10
     ok
 
 If the engine does have capabilities to declare, they should be returned as a one-line, semi-colon separated list after the identifier string. Here is the current list of recognized capability flags:
@@ -94,7 +94,7 @@ If the engine does have capabilities to declare, they should be returned as a on
 *Example (where the engine supports all expansion pieces):*
 
     info
-    id Mzinga.Engine v1.0
+    id MzingaEngine v0.10
     Mosquito;Ladybug;Pillbug
     ok
 

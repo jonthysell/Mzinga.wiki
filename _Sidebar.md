@@ -12,6 +12,8 @@
 
 [MzingaEngine](MzingaEngine)
 
+[MzingaPerft](MzingaPerft)
+
 [MzingaTrainer](MzingaTrainer)
 
 **Other**

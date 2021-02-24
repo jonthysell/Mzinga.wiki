@@ -1,0 +1,1 @@
+_MzingaPerft_ is a command-line utility for measuring Mzinga's performance by running [Perft](Perft).

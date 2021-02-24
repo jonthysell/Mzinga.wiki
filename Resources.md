@@ -6,23 +6,26 @@
 ## Hive Software ##
 
 ### Official ###
-* [Hive | BlueLine Game Studios](http://bluelinegamestudios.com/hive-game/) (Windows/Mac/Linux)
+* [Hive | BlueLine Game Studios](http://bluelinegamestudios.com/hive-game/) (Windows/MacOS/Linux)
 * [Hive with AI](https://play.google.com/store/apps/details?id=com.jb.hive.android) (Android)
 
-### Other ###
-* [Hive at Boardspace.net](http://www.boardspace.net/english/about_hive.html) (Windows/Mac/Linux/Android/iOS)
+### Unofficial ### 
+* [Hive at Boardspace.net](http://www.boardspace.net/english/about_hive.html) (Windows/MacOS/Linux/Android/iOS)
 * [Hive &bull; Board Game Arena](https://en.boardgamearena.com/#!gamepanel?game=hive) (Web)
+
+### Other ###
 * [Bugs AI for Hive®](http://bugs.pacejo.net/) (Web)
-* [Play Hive](https://playhive.herokuapp.com/) (Web)
-* [Hive Game Reviewer](https://archive.codeplex.com/?p=hivegamereviewer) (Windows)
 * [Hive (corlio)](https://corlio.github.io/hive/) (Web)
-* [Hive_Game (Plinz)](https://github.com/Plinz/Hive_Game)
-* [The Hive (jclopes)](https://github.com/jclopes/hive)
-* [HiveMind (cmelchior)](https://github.com/cmelchior/hivemind)
+* [Hive Game Reviewer](https://archive.codeplex.com/?p=hivegamereviewer) (Windows)
 * [Hive-bga2bs (DavidEGx)](https://github.com/DavidEGx/Hive-bga2bs)
+* [HiveMind (cmelchior)](https://github.com/cmelchior/hivemind)
+* [Hive_Game (Plinz)](https://github.com/Plinz/Hive_Game)
+* [MzingaCpp (jonthysell)](https://github.com/jonthysell/MzingaCpp) (Windows/MacOS/Linux)
+* [Play Hive](https://playhive.herokuapp.com/) (Web)
+* [The Hive (jclopes)](https://github.com/jclopes/hive)
+* [UHP Sample Code (jonthysell)](https://github.com/jonthysell/UHPSampleCode) (Windows/MacOS/Linux)
 * [hiveplusplus (harootune)](https://github.com/harootune/hiveplusplus)
-* [MzingaCpp (jonthysell)](https://github.com/jonthysell/MzingaCpp)
-* [UHP Sample Code (jonthysell)](https://github.com/jonthysell/UHPSampleCode) (Windows/Mac/Linux)
+* [roach: Ranked Online Arena for Computer Hive](https://github.com/wgreenberg/roach)
 
 ## Programming AI ##
 * [Chess Programming Wiki](https://www.chessprogramming.org/)

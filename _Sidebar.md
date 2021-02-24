@@ -4,7 +4,7 @@
 
 [Hive](Hive)
 
-**Projects**
+**Mzinga's Projects**
 
 [Universal Hive Protocol](UniversalHiveProtocol)
 

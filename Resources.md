@@ -22,6 +22,7 @@
 * [Hive-bga2bs (DavidEGx)](https://github.com/DavidEGx/Hive-bga2bs)
 * [hiveplusplus (harootune)](https://github.com/harootune/hiveplusplus)
 * [MzingaCpp (jonthysell)](https://github.com/jonthysell/MzingaCpp)
+* [UHP Sample Code (jonthysell)](https://github.com/jonthysell/UHPSampleCode) (Windows/Mac/Linux)
 
 ## Programming AI ##
 * [Chess Programming Wiki](https://www.chessprogramming.org/)

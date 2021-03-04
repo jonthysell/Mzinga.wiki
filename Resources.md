@@ -21,6 +21,7 @@
 * [HiveMind (cmelchior)](https://github.com/cmelchior/hivemind)
 * [Hive_Game (Plinz)](https://github.com/Plinz/Hive_Game)
 * [MzingaCpp (jonthysell)](https://github.com/jonthysell/MzingaCpp) (Windows/MacOS/Linux)
+* [Nokamute (edre)](https://github.com/edre/nokamute)
 * [Play Hive](https://playhive.herokuapp.com/) (Web)
 * [The Hive (jclopes)](https://github.com/jclopes/hive)
 * [UHP Sample Code (jonthysell)](https://github.com/jonthysell/UHPSampleCode) (Windows/MacOS/Linux)

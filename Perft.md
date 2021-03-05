@@ -41,18 +41,16 @@ Another important use for perft is to determine how quickly an engine can calcul
 
 | Depth |             Nodes |    Time** | Speed (KN/s)** |
 |------:|------------------:|----------:|---------------:|
-|     0 |                 1 |       1ms |            1.0 |
-|     1 |                 4 |       3ms |            1.3 |
-|     2 |                96 |      30ms |            3.2 |
+|     0 |                 1 |       2ms |            0.5 |
+|     1 |                 4 |       2ms |            2.0 |
+|     2 |                96 |       3ms |           32.0 |
 |     3 |             1,440 |       2ms |          720.0 |
-|     4 |            21,600 |       8ms |        2,700.0 |
-|     5 |           516,240 |      86ms |        6,002.8 |
-|     6 |        12,219,480 |   1,496ms |        8,168.1 |
-|     7 |       181,641,900 |       35s |        5,198.8 |
-|     8 |     2,657,392,800 |     9m07s |        4,855.7 |
-|     9 |    99,375,893,436 |     4h43m |        5,858.7 |
+|     4 |            21,600 |      20ms |        1,080.0 |
+|     5 |           516,240 |     249ms |        2,073.3 |
+|     6 |        12,219,480 |   4,180ms |        2,923.3 |
+|     7 |       181,641,900 | 122,561ms |        1,482.1 |
 
-**: Calculated with Mzinga v0.10 on an AMD Ryzen 7 1700X (8 cores @ 3.40GHz) with 32GB RAM.
+**: Calculated with Mzinga v0.10.1 on an AMD Ryzen 7 1700X (8 cores @ 3.40GHz) with 32GB RAM.
 
 ### Mzinga Perft Notes ###
 

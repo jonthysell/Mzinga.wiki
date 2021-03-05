@@ -48,7 +48,8 @@ Another important use for perft is to determine how quickly an engine can calcul
 |     4 |            21,600 |      20ms |        1,080.0 |
 |     5 |           516,240 |     249ms |        2,073.3 |
 |     6 |        12,219,480 |   4,180ms |        2,923.3 |
-|     7 |       181,641,900 | 122,561ms |        1,482.1 |
+|     7 |       181,641,900 |     2m 2s |        1,482.1 |
+|     8 |     2,657,392,800 |   33m 46s |        1,311.6 |
 
 **: Calculated with Mzinga v0.10.1 on an AMD Ryzen 7 1700X (8 cores @ 3.40GHz) with 32GB RAM.
 

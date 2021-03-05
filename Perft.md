@@ -37,6 +37,14 @@ Note: Numbers in italics have not been independently verified.
 
 Another important use for perft is to determine how quickly an engine can calculate the number of valid moves at any position. By timing how long it takes to calculate a perft result, one can do engine-to-engine performance comparisons, which is usually reported in thousands of nodes visited per second (KN/s).
 
+### Mzinga Perft Notes ###
+
+Mzinga follows these rules when generating moves:
+1. The Queen Bee cannot be played on a player's first turn.
+2. If a player has multiple bugs of the same type in their hand, then only one is used to calculate the number of valid placements. Ie. if you have two ants in your hand, and five open positions to place a bug, you have five valid moves, not ten.
+3. A player can only Pass if there are no other legal moves, and then that Pass counts as one move for the purposes of calculating perft.
+4. When the game is over (one or both Queen Bees are surrounded), then the move generator should return 0 moves.
+
 ### Mzinga Base Perft Performance (Initial Position) ###
 
 | Depth |             Nodes |    Time** | Speed (KN/s)** |
@@ -53,15 +61,7 @@ Another important use for perft is to determine how quickly an engine can calcul
 
 **: Calculated with Mzinga v0.10.1 on an AMD Ryzen 7 1700X (8 cores @ 3.40GHz) with 32GB RAM.
 
-### Mzinga Perft Notes ###
-
-Mzinga follows these rules when generating moves:
-1. The Queen Bee cannot be played on a player's first turn.
-2. If a player has multiple bugs of the same type in their hand, then only one is used to calculate the number of valid placements. Ie. if you have two ants in your hand, and five open positions to place a bug, you have five valid moves, not ten.
-3. A player can only Pass if there are no other legal moves, and then that Pass counts as one move for the purposes of calculating perft.
-4. When the game is over (one or both Queen Bees are surrounded), then the move generator should return 0 moves.
-
-### External References: ###
+## External References: ##
 
 * <http://chessprogramming.wikispaces.com/Perft>
 * <http://www.aartbik.com/MISC/checkers.html>

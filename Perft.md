@@ -16,7 +16,7 @@ After the first two turns, as Queens can come into play and pieces can not only 
 
 ## Perft Results (Initial Position) ##
 
-All of these numbers were calculated using Mzinga following the notes below.
+All of these numbers were calculated using Mzinga following the [notes](#mzinga-perft-notes) below.
 
 | Depth |       Base Nodes |            Base+M |            Base+L |            Base+P |             Base+ML |             Base+MP |             Base+LP |             Base+MLP |
 |------:|-----------------:|------------------:|------------------:|------------------:|--------------------:|--------------------:|--------------------:|---------------------:|
@@ -37,30 +37,30 @@ Note: Numbers in italics have not been independently verified.
 
 Another important use for perft is to determine how quickly an engine can calculate the number of valid moves at any position. By timing how long it takes to calculate a perft result, one can do engine-to-engine performance comparisons, which is usually reported in thousands of nodes visited per second (KN/s), i.e. # of nodes / the time in milliseconds.
 
-### Mzinga Perft Notes ###
+### Mzinga Perft Performance (Initial Position) ###
+
+Results from Mzinga v0.10.7 on an AMD Ryzen 7 1700X (8 cores @ 3.40GHz) with 32GB RAM.
+
+| Depth |           Nodes |        Time | Speed (KN/s) |
+|------:|----------------:|------------:|-------------:|
+|     0 |               1 |         2ms |          0.5 |
+|     1 |               4 |         2ms |          2.0 |
+|     2 |              96 |         6ms |         16.0 |
+|     3 |           1,440 |         0ms |      &infin; |
+|     4 |          21,600 |         4ms |      5,400.0 |
+|     5 |         516,240 |        77ms |      6,704.4 |
+|     6 |      12,219,480 |     1,061ms |     11,516.9 |
+|     7 |     181,641,900 |         37s |      4,911.9 |
+|     8 |   2,657,392,800 |      9m 58s |      4,441.3 |
+|     9 |  99,376,027,356 |  6h 05m 56s |      4,526.1 |
+
+## Mzinga Perft Notes ##
 
 Mzinga follows these rules when generating moves:
 1. The Queen Bee cannot be played on a player's first turn.
-2. If a player has multiple bugs of the same type in their hand, then only one is used to calculate the number of valid placements. Ie. if you have two ants in your hand, and five open positions to place a bug, you have five valid moves, not ten.
+2. If a player has multiple bugs of the same type in their hand, then only one is used to calculate the number of valid placements. I.e. if you have two ants in your hand, and five open positions to place a bug, you have five valid moves, not ten.
 3. A player can only Pass if there are no other legal moves, and then that Pass counts as one move for the purposes of calculating perft.
 4. When the game is over (one or both Queen Bees are surrounded), then the move generator should return 0 moves.
-
-### Mzinga Base Perft Performance (Initial Position) ###
-
-| Depth |           Nodes |      Time** | Speed (KN/s)** |
-|------:|----------------:|------------:|---------------:|
-|     0 |               1 |         2ms |            0.5 |
-|     1 |               4 |         2ms |            2.0 |
-|     2 |              96 |         6ms |           16.0 |
-|     3 |           1,440 |         0ms |        &infin; |
-|     4 |          21,600 |         4ms |        5,400.0 |
-|     5 |         516,240 |        77ms |        6,704.4 |
-|     6 |      12,219,480 |     1,061ms |       11,516.9 |
-|     7 |     181,641,900 |         37s |        4,911.9 |
-|     8 |   2,657,392,800 |      9m 58s |        4,441.3 |
-|     9 |  99,376,027,356 |  6h 05m 56s |        4,526.1 |
-
-**: Calculated with Mzinga v0.10.7 on an AMD Ryzen 7 1700X (8 cores @ 3.40GHz) with 32GB RAM.
 
 ## External References: ##
 

@@ -16,7 +16,7 @@ After the first two turns, as Queens can come into play and pieces can not only 
 
 ## Perft Results (Initial Position) ##
 
-All of these numbers were calculated using Mzinga following the [notes](#mzinga-perft-notes) below.
+All of these numbers were calculated using [MzingaPerft](MzingaPerft) following the [notes](#mzinga-perft-notes) below.
 
 | Depth |       Base Nodes |            Base+M |            Base+L |            Base+P |             Base+ML |             Base+MP |             Base+LP |             Base+MLP |
 |------:|-----------------:|------------------:|------------------:|------------------:|--------------------:|--------------------:|--------------------:|---------------------:|
@@ -29,7 +29,7 @@ All of these numbers were calculated using Mzinga following the [notes](#mzinga-
 |     6 |     _12,219,480_ |      _34,233,432_ |      _34,233,672_ |      _34,395,984_ |        _85,201,200_ |        _85,492,248_ |        _85,457,136_ |        _192,353,904_ |
 |     7 |    _181,641,900_ |     _527,164,524_ |     _529,630,188_ |     _532,753,872_ |     _1,357,078,404_ |     _1,363,837,116_ |     _1,366,372,440_ |      _3,151,035,948_ |
 |     8 |  _2,657,392,800_ |   _8,000,790,798_ |   _8,072,006,754_ |   _8,134,286,034_ |    _21,314,716,308_ |    _21,467,457,180_ |    _21,547,245,672_ |     _50,945,151,390_ |
-|     9 | _99,376,027,356_ |                   |                   |                   |                     |                     |                     |                      |
+|     9 | _99,376,027,356_ | _341,738,424,810_ | _345,842,146,422_ | _346,017,781,674_ |                     |                     |                     |                      |
 
 Note: Numbers in italics have not been independently verified.
 
@@ -39,7 +39,7 @@ Another important use for perft is to determine how quickly an engine can calcul
 
 ### Mzinga Perft Performance (Initial Position) ###
 
-Results from Mzinga v0.10.7 on an AMD Ryzen 7 1700X (8 cores @ 3.40GHz) with 32GB RAM.
+Results from [MzingaPerft](MzingaPerft) v0.10.7 on an AMD Ryzen 7 1700X (8 cores @ 3.40GHz) with 32GB RAM.
 
 | Depth |           Nodes |        Time | Speed (KN/s) |
 |------:|----------------:|------------:|-------------:|

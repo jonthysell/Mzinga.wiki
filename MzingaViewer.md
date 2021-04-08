@@ -12,12 +12,12 @@ With MzingaViewer you can:
 
 ### Windows ###
 
-![MzingaViewer Windows Screenshot](https://github.com/jonthysell/Mzinga/raw/master/.github/mzingaviewer-windows.png)
+![MzingaViewer Windows Screenshot](https://github.com/jonthysell/Mzinga/raw/main/.github/mzingaviewer-windows.png)
 
 ### MacOS ###
 
-![MzingaViewer MacOS Screenshot](https://github.com/jonthysell/Mzinga/raw/master/.github/mzingaviewer-macos.png)
+![MzingaViewer MacOS Screenshot](https://github.com/jonthysell/Mzinga/raw/main/.github/mzingaviewer-macos.png)
 
 ### Linux ###
 
-![MzingaViewer Linux Screenshot](https://github.com/jonthysell/Mzinga/raw/master/.github/mzingaviewer-linux.png)
+![MzingaViewer Linux Screenshot](https://github.com/jonthysell/Mzinga/raw/main/.github/mzingaviewer-linux.png)

@@ -3,9 +3,10 @@ _MzingaViewer_ is a graphical application which can drive [MzingaEngine](MzingaE
 MzingaViewer is not meant to be graphically impressive or compete with commercial versions of Hive, but rather be a ready-made UI for developers who'd rather focus their time on building a compatible engine and AI.
 
 With MzingaViewer you can:
-* Play Hive against the Engine's AI
+* Play Hive against the built-in MzingaEngine AI
+* Play Hive against any external UHP engine's AI
 * Play with or without expansion pieces
-* Review previously played games
+* Review previously played games in SGF or PGN format
 * Change various visual and play options to customize your experience
 
 ## Screenshots ## 

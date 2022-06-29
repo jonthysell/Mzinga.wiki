@@ -18,7 +18,7 @@ After the first two turns, as Queens can come into play and pieces can not only 
 
 All of these numbers were calculated using [MzingaPerft](MzingaPerft) v0.12.8 following the [notes](#mzinga-perft-notes) below.
 
-| Depth |       Base Nodes |            Base+M |            Base+L |            Base+P |
+| Depth |             Base |            Base+M |            Base+L |            Base+P |
 |------:|-----------------:|------------------:|------------------:|------------------:|
 |     0 |                1 |                 1 |                 1 |                 1 |
 |     1 |                4 |                 5 |                 5 |                 5 |

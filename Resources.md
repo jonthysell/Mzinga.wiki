@@ -29,7 +29,7 @@
 * [roach: Ranked Online Arena for Computer Hive](https://github.com/wgreenberg/roach)
 * [Beekeeper (FjF)](https://github.com/Fjf/Beekeeper)
 
-<a id="1">¹</a>: Implements a UHP-compatible Engine
+<a id="1">¹</a>: Implements a UHP-compatible game engine
 
 ## Programming AI ##
 * [Chess Programming Wiki](https://www.chessprogramming.org/)

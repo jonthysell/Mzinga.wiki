@@ -11,4 +11,4 @@ Emulating that, Mzinga also proposes dividing Hive software into engines and vie
 * [MzingaEngine](MzingaEngine): a UHP-compatible game engine for Windows, MacOS, and Linux
 * [MzingaViewer](MzingaViewer): a UHP-compatible game viewer for Windows, MacOS, and Linux
 
-Checkout the links on the sidebar for more information.
+Check out the links on the sidebar for more information.

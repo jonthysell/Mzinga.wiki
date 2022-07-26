@@ -20,13 +20,16 @@
 * [Hive-bga2bs (DavidEGx)](https://github.com/DavidEGx/Hive-bga2bs)
 * [HiveMind (cmelchior)](https://github.com/cmelchior/hivemind)
 * [Hive_Game (Plinz)](https://github.com/Plinz/Hive_Game)
-* [MzingaCpp (jonthysell)](https://github.com/jonthysell/MzingaCpp) (Windows/MacOS/Linux)
-* [Nokamute (edre)](https://github.com/edre/nokamute)
+* [MzingaCpp (jonthysell)](https://github.com/jonthysell/MzingaCpp) (Windows/MacOS/Linux)[¹](#1)
+* [Nokamute (edre)](https://github.com/edre/nokamute) (Windows/Linux)[¹](#1)
 * [Play Hive](https://playhive.herokuapp.com/) (Web)
 * [The Hive (jclopes)](https://github.com/jclopes/hive)
-* [UHP Sample Code (jonthysell)](https://github.com/jonthysell/UHPSampleCode) (Windows/MacOS/Linux)
+* [UHP Sample Code (jonthysell)](https://github.com/jonthysell/UHPSampleCode) (Windows/MacOS/Linux)[¹](#1)
 * [hiveplusplus (harootune)](https://github.com/harootune/hiveplusplus)
 * [roach: Ranked Online Arena for Computer Hive](https://github.com/wgreenberg/roach)
+* [Beekeeper (FjF)](https://github.com/Fjf/Beekeeper)
+
+<a id="1">¹</a>: UHP compatible
 
 ## Programming AI ##
 * [Chess Programming Wiki](https://www.chessprogramming.org/)

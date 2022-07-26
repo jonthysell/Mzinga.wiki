@@ -8,4 +8,4 @@ So if you're interested, here are some tips to get started building your own UHP
     1. Try manually sending some UHP commands to the engine and see what happens.
     1. Try configuring MzingaViewer to use an external UHP engine (`Viewer > Viewer Options > Engine`) such as the standalone [MzingaEngine](MzingaEngine). See the [Resources](Resources) page for other UHP engines to try.
 1. Check out the [UHP Sample Code](https://github.com/jonthysell/UHPSampleCode) repo for minimal implementations of basic UHP engines in various programming languages.
-1. Browse through the Core and Engine code in the [Mzinga folder](https://github.com/jonthysell/Mzinga/tree/main/src/Mzinga) to see what a fully-fledged UHP engine can look like.
+1. Browse through the Core and Engine code in the [Mzinga folder](https://github.com/jonthysell/Mzinga/tree/main/src/Mzinga) to see what a fully-fledged UHP engine _can_ look like.

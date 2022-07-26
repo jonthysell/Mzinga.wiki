@@ -4,6 +4,8 @@
 
 [Hive](Hive)
 
+[Building an Engine](BuildingAnEngine)
+
 **Mzinga's Projects**
 
 [Universal Hive Protocol](UniversalHiveProtocol)

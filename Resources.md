@@ -8,6 +8,7 @@
 ### Official ###
 * [Hive | BlueLine Game Studios](http://bluelinegamestudios.com/hive-game/) (Windows/MacOS/Linux)
 * [Hive with AI](https://play.google.com/store/apps/details?id=com.jb.hive.android) (Android)
+* [lihive.org](https://www.lihive.org/)
 
 ### Unofficial ### 
 * [Hive at Boardspace.net](http://www.boardspace.net/english/about_hive.html) (Windows/MacOS/Linux/Android/iOS)
@@ -20,6 +21,7 @@
 * [Hive-bga2bs (DavidEGx)](https://github.com/DavidEGx/Hive-bga2bs)
 * [HiveMind (cmelchior)](https://github.com/cmelchior/hivemind)
 * [Hive_Game (Plinz)](https://github.com/Plinz/Hive_Game)
+* [Hive_sgf-to-pgn (IongIer)](https://github.com/IongIer/Hive_sgf-to-pgn)
 * [MzingaCpp (jonthysell)](https://github.com/jonthysell/MzingaCpp) (Windows/MacOS/Linux)[¹](#1)
 * [Nokamute (edre)](https://github.com/edre/nokamute) (Windows/Linux)[¹](#1)
 * [Play Hive](https://playhive.herokuapp.com/) (Web)

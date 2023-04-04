@@ -8,7 +8,7 @@
 ### Official ###
 * [Hive | BlueLine Game Studios](http://bluelinegamestudios.com/hive-game/) (Windows/MacOS/Linux)
 * [Hive with AI](https://play.google.com/store/apps/details?id=com.jb.hive.android) (Android)
-* [lihive.org](https://www.lihive.org/)
+* [lihive.org](https://www.lihive.org/) (Web)
 
 ### Unofficial ### 
 * [Hive at Boardspace.net](http://www.boardspace.net/english/about_hive.html) (Windows/MacOS/Linux/Android/iOS)
